@@ -355,7 +355,7 @@ const pt: Dict = {
       galleryDiagramCaption: "Arquitetura — simulação → API → dashboards",
     },
     jarvis: {
-      name: "JARVIS",
+      name: "Nôra",
       tagline: "Plataforma pessoal de IA — orquestração com memória e permissões explícitas.",
       problem:
         "Ferramentas de IA genéricas não conhecem meu contexto: projetos, decisões e rotina. Eu queria um sistema pessoal que orquestrasse tarefas com memória e permissões explícitas.",
@@ -370,7 +370,7 @@ const pt: Dict = {
         "Fases 1–3 implementadas e validadas — pipeline vertical completo funcionando com dados reais.",
       status: "Em evolução — fases 1–3 concluídas",
       stack: ["Python", "Pydantic", "SQLite", "FastAPI", "Vanilla JS"],
-      mediaAlt: "Interface do JARVIS — centro de comando com orbe de status",
+      mediaAlt: "Interface da Nôra — centro de comando com orbe de status",
     },
   },
   experience: {
@@ -678,7 +678,7 @@ const en: Dict = {
       galleryDiagramCaption: "Architecture — simulation → API → dashboards",
     },
     jarvis: {
-      name: "JARVIS",
+      name: "Nôra",
       tagline: "Personal AI platform — orchestration with memory and explicit permissions.",
       problem:
         "Generic AI tools don't know my context: projects, decisions and daily routine. I wanted a personal system to orchestrate tasks with memory and explicit permissions.",
@@ -693,7 +693,7 @@ const en: Dict = {
         "Phases 1–3 implemented and validated — full vertical pipeline working with real data.",
       status: "Evolving — phases 1–3 complete",
       stack: ["Python", "Pydantic", "SQLite", "FastAPI", "Vanilla JS"],
-      mediaAlt: "JARVIS interface — command center with status orb",
+      mediaAlt: "Nôra interface — command center with status orb",
     },
   },
   experience: {
@@ -1002,7 +1002,7 @@ const es: Dict = {
       galleryDiagramCaption: "Arquitectura — simulación → API → dashboards",
     },
     jarvis: {
-      name: "JARVIS",
+      name: "Nôra",
       tagline: "Plataforma personal de IA — orquestación con memoria y permisos explícitos.",
       problem:
         "Las herramientas de IA genéricas no conocen mi contexto: proyectos, decisiones y rutina. Quería un sistema personal que orquestara tareas con memoria y permisos explícitos.",
@@ -1017,7 +1017,7 @@ const es: Dict = {
         "Fases 1–3 implementadas y validadas — pipeline vertical completo funcionando con datos reales.",
       status: "En evolución — fases 1–3 completadas",
       stack: ["Python", "Pydantic", "SQLite", "FastAPI", "Vanilla JS"],
-      mediaAlt: "Interfaz de JARVIS — centro de comando con orbe de estado",
+      mediaAlt: "Interfaz de Nôra — centro de comando con orbe de estado",
     },
   },
   experience: {

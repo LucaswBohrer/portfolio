@@ -56,7 +56,7 @@ export const projects: Project[] = [
     mediaSrc: "/cases/jarvis-ui.png",
     mediaWidth: 1200,
     mediaHeight: 750,
-    title: { pt: "JARVIS", en: "JARVIS", es: "JARVIS" },
+    title: { pt: "Nôra", en: "Nôra", es: "Nôra" },
     description: {
       pt: "Plataforma pessoal de IA local-first: orquestração de tarefas, memória tipada, política de permissões e integração com o NEXUS via API.",
       en: "Local-first personal AI platform: task orchestration, typed memory, permission policies and NEXUS integration via API.",
