@@ -69,6 +69,24 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "raio-x-360",
+    repo: null, // private team repo (Appmax hackathon) — no public link
+    language: "Python",
+    tags: { pt: ["Python", "Scoring", "IA", "Hackathon"], en: ["Python", "Scoring", "AI", "Hackathon"], es: ["Python", "Scoring", "IA", "Hackathon"] },
+    categories: ["ai", "systems"],
+    title: { pt: "Raio X 360", en: "Raio X 360", es: "Raio X 360" },
+    description: {
+      pt: "Engine de scoring para análise 360° de empresas: potencial, risco e prioridade a partir de 100 URLs, com fit de produto e percepção de clientes. Construído em equipe de 3 no hackathon TalentIA Lab da Appmax (dez/2026).",
+      en: "Scoring engine for a 360° business analysis: potential, risk and priority from 100 URLs, with product fit and customer perception. Built in a team of 3 at Appmax's TalentIA Lab hackathon (Dec 2026).",
+      es: "Motor de scoring para análisis 360° de empresas: potencial, riesgo y prioridad a partir de 100 URLs, con ajuste de producto y percepción de clientes. Construido en equipo de 3 en el hackathon TalentIA Lab de Appmax (dic/2026).",
+    },
+    highlights: {
+      pt: ["Engine de scoring determinística", "Análise de 100 empresas", "Fit de produto e percepção"],
+      en: ["Deterministic scoring engine", "100-company analysis", "Product fit and perception"],
+      es: ["Motor de scoring determinístico", "Análisis de 100 empresas", "Ajuste de producto y percepción"],
+    },
+  },
+  {
     slug: "axion",
     repo: "LucaswBohrer/AxionLabs-site",
     language: "TypeScript",
