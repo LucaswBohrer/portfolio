@@ -33,19 +33,24 @@ export const themeInitScript = `(function(){try{var t=localStorage.getItem('${ST
 
 export function ThemeProvider({ children }: { children: ReactNode }) {
   const [theme, setThemeState] = useState<Theme>("dark");
+  const [ready, setReady] = useState(false);
 
   useEffect(() => {
     setThemeState(resolveInitial());
+    setReady(true);
   }, []);
 
   useEffect(() => {
+    // Só aplica/persiste depois de resolver o tema inicial — senão o
+    // default "dark" sobrescreve a preferência salva no localStorage.
+    if (!ready) return;
     document.documentElement.setAttribute("data-theme", theme);
     try {
       window.localStorage.setItem(STORAGE_KEY, theme);
     } catch {
       /* storage indisponível — tema só vale na sessão */
     }
-  }, [theme]);
+  }, [theme, ready]);
 
   const toggleTheme = useCallback(() => {
     setThemeState((t) => (t === "dark" ? "light" : "dark"));

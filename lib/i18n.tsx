@@ -26,7 +26,7 @@ export interface CaseStudyDict {
 }
 
 export interface Dict {
-  nav: { home: string; about: string; projects: string; playground: string; experience: string; contact: string };
+  nav: { home: string; about: string; projects: string; showcase: string; playground: string; experience: string; contact: string };
   menu: { open: string; close: string; language: string };
   theme: { toggle: string; label: string };
   hero: {
@@ -100,6 +100,14 @@ export interface Dict {
       viewRun: string;
       ariaExplainer: string;
     };
+  };
+  showcase: {
+    eyebrow: string;
+    title: string;
+    subtitle: string;
+    countLabel: string;
+    conceptBadge: string;
+    viewLive: string;
   };
   caseStudies: {
     nexus: CaseStudyDict;
@@ -184,7 +192,7 @@ export interface Dict {
 }
 
 const pt: Dict = {
-  nav: { home: "Início", about: "Sobre", projects: "Projetos", playground: "Playground", experience: "Experiência", contact: "Contato" },
+  nav: { home: "Início", about: "Sobre", projects: "Projetos", showcase: "Vitrine", playground: "Playground", experience: "Experiência", contact: "Contato" },
   menu: { open: "Abrir menu", close: "Fechar menu", language: "Idioma" },
   theme: { toggle: "Alternar entre tema claro e escuro", label: "Tema" },
   hero: {
@@ -316,6 +324,15 @@ const pt: Dict = {
       ariaExplainer:
         "Número de testes coletados automaticamente pelo pytest na última execução bem-sucedida do CI",
     },
+  },
+  showcase: {
+    eyebrow: "Vitrine",
+    title: "Sites para negócios locais.",
+    subtitle:
+      "Conceitos vivos criados para negócios reais da região — cada um com identidade e estrutura próprias, interativo de verdade e com o pedido caindo no WhatsApp. São demonstrações: os negócios ainda não são clientes.",
+    countLabel: "{n} sites no ar",
+    conceptBadge: "Conceito",
+    viewLive: "Ver site ao vivo",
   },
   caseStudies: {
     nexus: {
@@ -508,7 +525,7 @@ const pt: Dict = {
 };
 
 const en: Dict = {
-  nav: { home: "Home", about: "About", projects: "Projects", playground: "Playground", experience: "Experience", contact: "Contact" },
+  nav: { home: "Home", about: "About", projects: "Projects", showcase: "Showcase", playground: "Playground", experience: "Experience", contact: "Contact" },
   menu: { open: "Open menu", close: "Close menu", language: "Language" },
   theme: { toggle: "Switch between light and dark theme", label: "Theme" },
   hero: {
@@ -639,6 +656,15 @@ const en: Dict = {
       ariaExplainer:
         "Number of tests collected automatically by pytest in the last successful CI run",
     },
+  },
+  showcase: {
+    eyebrow: "Showcase",
+    title: "Websites for local businesses.",
+    subtitle:
+      "Live concepts built for real businesses in my region — each with its own identity and structure, truly interactive, with orders landing on WhatsApp. These are demos: the businesses are not clients yet.",
+    countLabel: "{n} live sites",
+    conceptBadge: "Concept",
+    viewLive: "View live site",
   },
   caseStudies: {
     nexus: {
@@ -831,7 +857,7 @@ const en: Dict = {
 };
 
 const es: Dict = {
-  nav: { home: "Inicio", about: "Sobre mí", projects: "Proyectos", playground: "Playground", experience: "Experiencia", contact: "Contacto" },
+  nav: { home: "Inicio", about: "Sobre mí", projects: "Proyectos", showcase: "Vitrina", playground: "Playground", experience: "Experiencia", contact: "Contacto" },
   menu: { open: "Abrir menú", close: "Cerrar menú", language: "Idioma" },
   theme: { toggle: "Cambiar entre tema claro y oscuro", label: "Tema" },
   hero: {
@@ -963,6 +989,15 @@ const es: Dict = {
       ariaExplainer:
         "Número de pruebas recopiladas automáticamente por pytest en la última ejecución exitosa de CI",
     },
+  },
+  showcase: {
+    eyebrow: "Vitrina",
+    title: "Sitios para negocios locales.",
+    subtitle:
+      "Conceptos vivos creados para negocios reales de la región — cada uno con identidad y estructura propias, interactivo de verdad y con el pedido llegando a WhatsApp. Son demostraciones: los negocios aún no son clientes.",
+    countLabel: "{n} sitios en línea",
+    conceptBadge: "Concepto",
+    viewLive: "Ver sitio en vivo",
   },
   caseStudies: {
     nexus: {

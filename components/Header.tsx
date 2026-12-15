@@ -4,14 +4,14 @@ import { useEffect, useRef, useState } from "react";
 import { useLang, type Lang } from "@/lib/i18n";
 import { useTheme } from "@/lib/theme";
 
-export type TabId = "home" | "about" | "projects" | "playground" | "experience" | "contact";
+export type TabId = "home" | "about" | "projects" | "showcase" | "playground" | "experience" | "contact";
 
 interface HeaderProps {
   tab: TabId;
   onTab: (t: TabId) => void;
 }
 
-const tabs: TabId[] = ["home", "about", "projects", "playground", "experience", "contact"];
+const tabs: TabId[] = ["home", "about", "projects", "showcase", "playground", "experience", "contact"];
 
 export default function Header({ tab, onTab }: HeaderProps) {
   const { lang, setLang, t } = useLang();
@@ -62,14 +62,14 @@ export default function Header({ tab, onTab }: HeaderProps) {
           <span className="font-display flex h-9 w-9 items-center justify-center rounded-lg border border-accent/30 bg-accent/10 text-sm font-bold text-accent transition-colors group-hover:bg-accent/20">
             LW
           </span>
-          <span className="font-display hidden text-[15px] font-semibold tracking-tight text-fog sm:block">
+          <span className="font-display hidden whitespace-nowrap text-[15px] font-semibold tracking-tight text-fog sm:block">
             Lucas Welter Bohrer
           </span>
         </button>
 
         {/* tabs — desktop */}
         <nav
-          className="hidden items-center gap-1 rounded-full border border-line bg-tint/[0.03] p-1 md:flex"
+          className="hidden items-center gap-1 rounded-full border border-line bg-tint/[0.03] p-1 lg:flex"
           aria-label="Sections"
         >
           {tabs.map((id) => (
@@ -77,7 +77,7 @@ export default function Header({ tab, onTab }: HeaderProps) {
               key={id}
               onClick={() => onTab(id)}
               aria-current={tab === id ? "page" : undefined}
-              className={`relative rounded-full px-3 py-1.5 text-[13px] font-medium transition-colors sm:px-4 ${
+              className={`relative whitespace-nowrap rounded-full px-3 py-1.5 text-[13px] font-medium transition-colors xl:px-4 ${
                 tab === id ? "text-ink" : "text-muted hover:text-fog"
               }`}
             >
@@ -90,7 +90,7 @@ export default function Header({ tab, onTab }: HeaderProps) {
         </nav>
 
         {/* theme + language — desktop */}
-        <div className="hidden items-center gap-2 md:flex">
+        <div className="hidden items-center gap-2 lg:flex">
           <button
             onClick={toggleTheme}
             aria-label={t.theme.toggle}
@@ -129,7 +129,7 @@ export default function Header({ tab, onTab }: HeaderProps) {
         </div>
 
         {/* hamburger — mobile */}
-        <div className="relative md:hidden" ref={menuRef}>
+        <div className="relative lg:hidden" ref={menuRef}>
           <button
             ref={buttonRef}
             onClick={() => setOpen((o) => !o)}
