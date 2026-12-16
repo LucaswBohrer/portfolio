@@ -12,6 +12,7 @@ import AuroraPlayground from "@/components/AuroraPlayground";
 import Experience from "@/components/Experience";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+import AiAttendant from "@/components/AiAttendant";
 
 export default function Home() {
   const [tab, setTab] = useState<TabId>("home");
@@ -64,6 +65,7 @@ export default function Home() {
         )}
       </main>
       <Footer />
+      <AiAttendant />
     </div>
   );
 }
